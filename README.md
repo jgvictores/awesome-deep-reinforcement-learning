@@ -596,3 +596,4 @@ Only accounting those with same objective as RL.
 - [terryum/awesome-deep-learning-papers#new-papers](https://github.com/terryum/awesome-deep-learning-papers#new-papers)
 - [hanjuku-kaso/awesome-offline-rl](https://github.com/hanjuku-kaso/awesome-offline-rl)
 - [wwxFromTju/awesome-reinforcement-learning-lib](https://github.com/wwxFromTju/awesome-reinforcement-learning-lib)
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) (curated robot-learning environments, datasets, and benchmarks)
