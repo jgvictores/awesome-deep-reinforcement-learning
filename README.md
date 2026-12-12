@@ -480,6 +480,7 @@ Comparison:
   - [NVIDIA-Omniverse/IsaacGymEnvs](https://github.com/NVIDIA-Omniverse/IsaacGymEnvs)
   - [leggedrobotics/legged_gym](https://github.com/leggedrobotics/legged_gym)
   - [argonrobotics-ai/alloy](https://github.com/argonrobotics-ai/alloy) (multi-material physics engine with Gymnasium vector environments)
+  - [CLICKPCLICK/modo-sim](https://github.com/CLICKPCLICK/modo-sim) (MuJoCo Push-T and Push-L tasks with a benchmark that checks whether learned world models rank policies like physics)
   - [osudrl/cassie-mujoco-sim](https://github.com/osudrl/cassie-mujoco-sim)
   - [utiasDSL/safe-control-gym](https://github.com/utiasDSL/safe-control-gym)
   - [deepmind/bsuite](https://github.com/deepmind/bsuite) (Environments, Algorithms, Benchmarking)
