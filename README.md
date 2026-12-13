@@ -481,6 +481,7 @@ Comparison:
   - [leggedrobotics/legged_gym](https://github.com/leggedrobotics/legged_gym)
   - [argonrobotics-ai/alloy](https://github.com/argonrobotics-ai/alloy) (multi-material physics engine with Gymnasium vector environments)
   - [osudrl/cassie-mujoco-sim](https://github.com/osudrl/cassie-mujoco-sim)
+  - [WhymustIhaveaname/elastra](https://github.com/WhymustIhaveaname/elastra) (MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies)
   - [utiasDSL/safe-control-gym](https://github.com/utiasDSL/safe-control-gym)
   - [deepmind/bsuite](https://github.com/deepmind/bsuite) (Environments, Algorithms, Benchmarking)
   - [openai/gym-soccer](https://github.com/openai/gym-soccer)
