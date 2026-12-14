@@ -482,6 +482,7 @@ Comparison:
   - [argonrobotics-ai/alloy](https://github.com/argonrobotics-ai/alloy) (multi-material physics engine with Gymnasium vector environments)
   - [CLICKPCLICK/modo-sim](https://github.com/CLICKPCLICK/modo-sim) (MuJoCo Push-T and Push-L tasks with a benchmark that checks whether learned world models rank policies like physics)
   - [osudrl/cassie-mujoco-sim](https://github.com/osudrl/cassie-mujoco-sim)
+  - [WhymustIhaveaname/elastra](https://github.com/WhymustIhaveaname/elastra) (MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies)
   - [utiasDSL/safe-control-gym](https://github.com/utiasDSL/safe-control-gym)
   - [deepmind/bsuite](https://github.com/deepmind/bsuite) (Environments, Algorithms, Benchmarking)
   - [openai/gym-soccer](https://github.com/openai/gym-soccer)
