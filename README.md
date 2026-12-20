@@ -537,6 +537,7 @@ Multi-agent:
   - [Farama-Foundation/MAgent2](https://github.com/Farama-Foundation/MAgent2)
   - [Unity-Technologies/ml-agents](https://github.com/Unity-Technologies/ml-agents) (Environments, Algorithms) (includes design of environments)
   - [LucasAlegre/sumo-rl](https://github.com/LucasAlegre/sumo-rl)
+  - [zorzalabs/handel](https://github.com/zorzalabs/handel) (four-player property-trading board game with negotiation, for self-play PPO agents, LLM agents and heuristic bots)
 
 ### RL/DRL Benchmarking
 
