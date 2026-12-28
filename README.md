@@ -587,6 +587,7 @@ Only accounting those with same objective as RL.
   - [CMA-ES/pycma](https://github.com/CMA-ES/pycma)
   - [hardmaru/estool](https://github.com/hardmaru/estool)
   - [CyberAgent/cmaes](https://github.com/CyberAgent/cmaes)
+  - [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) (CMA-ES finds the gait of a 3D-printable robot dog with twelve hobby servos in MuJoCo, on a laptop CPU)
 
 ## Misc Tools
 
